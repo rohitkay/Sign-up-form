@@ -9,6 +9,21 @@
   
   font-family:var(--font-family);
 }
+
+
+@font-face {
+  font-family: "LemonMilk";
+  src:
+    local("LemonMilk"),
+    url("./lemonmilk-webfont.woff") format("woff"),
+    url("./lemonmilk-webfont.woff2") format("woff2");
+}
+
+.logo{
+    font-family: "LemonMilk";
+    color: white;
+    font-size: 75px;
+}
 .main-container{
   display:flex;
   flex-direction:row;
@@ -24,16 +39,22 @@
 }
 .overlay{
   background-color:rgb(8,37,64,0.82) ;
-  padding:30px;
+  padding:80px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
   width:300px;
+  gap:30px;
   margin:auto;
   margin-top:150px;
   border-radius:10px;
 }
 .left-container{
-  background-image: url("./images/image1.png");
+  background-image: url("./images/background-image.jpg");
   background-repeat: no-repeat;
-  background-size: auto;
+  background-position: center;
+  background-size: 2000px 1000px;
   flex-grow:1;
   flex-basis:35%;
   flex-shrink:1;
