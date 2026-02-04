@@ -1,0 +1,129 @@
+:root{
+  padding:0;
+  margin:0;
+  --orange-color:#006FB9;
+  --dark-blue:#082540;
+  --dark-orange:#004E82;
+  --blue-color:#008CFF;
+  --font-family:"Arial","Verdana",sans-serif;
+  
+  font-family:var(--font-family);
+}
+.main-container{
+  display:flex;
+  flex-direction:row;
+  background-color:var(--dark-blue);
+  height:100vh;
+}
+
+#welcome-text{
+  color:white;
+  font-family:var(--font-family);
+  font-size:30px;
+  
+}
+.overlay{
+  background-color:rgb(8,37,64,0.82) ;
+  padding:30px;
+  width:300px;
+  margin:auto;
+  margin-top:150px;
+  border-radius:10px;
+}
+.left-container{
+  background-image: url("./images/image1.png");
+  background-repeat: no-repeat;
+  background-size: auto;
+  flex-grow:1;
+  flex-basis:35%;
+  flex-shrink:1;
+  padding:20px;
+  
+}
+.welcome-section{
+  padding:0 60px;
+  max-width:1000px;
+}
+
+.right-container{
+ flex-grow:1;
+  flex-shrink:1;
+  flex-basis:65%;
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+  box-sizing:border-box;
+  justify-content:center;
+}
+
+.form-box{
+  background-color:white;
+  padding:50px 60px;
+}
+
+.sign-up-text{
+  color:var(--orange-color);
+  font-weight:700;
+  font-size:33px;
+  margin:0 0px 10px 0;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.form-group{
+  display:flex;
+  gap:60px;
+  width:100%;
+  max-width:600px;
+}
+
+span{
+  width:100%;
+}
+input{
+  width:100%;
+  border-radius:7px;
+  border:solid 2px #A4A4A4;
+  padding:15px;
+}
+
+
+input:focus{
+  border:solid 2px var(--blue-color);
+  outline:none;
+}
+
+input[type="password"]:invalid {
+  border:solid 2px red
+}
+
+.complete-form-section{
+  padding:0 60px;
+}
+
+
+.create-button{
+  padding:15px;
+  border-radius:7px;
+  color:white;
+  background-color:var(--orange-color);
+  border:none;
+  font-size:16px;
+  transition: 0.3s ease;
+}
+
+.create-button:hover{
+  background-color:var(--dark-orange);
+  cursor:pointer;
+  transition: 0.3s ease;
+}
+.complete-form-section p{
+  color:white;
+}
+.complete-form-section a{
+  color:var(--orange-color);
+}
